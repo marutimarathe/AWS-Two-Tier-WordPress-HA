@@ -1,0 +1,2 @@
+WordPress & Linux commands
+All WordPress-installation & Linux commands are in the documentation Dir in the .pdf file

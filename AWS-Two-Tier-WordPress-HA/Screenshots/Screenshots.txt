@@ -1,0 +1,8 @@
+All Screenshots are in the documentation Dir in the .pdf file
+
+step1-vpc.png
+step2-ec2.png
+step3-rds.png
+step4-wordpress.png
+step5-alb-asg.png
+step6-rds-multiaz.png
